@@ -1,0 +1,75 @@
+body{
+    background-color: white;
+}
+
+.formLogin{
+    background-color: rgba(0, 0, 0, 0.6);
+    margin-top: 7%;
+    margin-left: 33%;
+    margin-right: 33%;
+    padding: 40px;
+    border-radius: 10px;
+}
+
+.inusuario{
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    padding-left: 36px;
+    padding-right: 36px;
+    margin: 10px;
+    text-align: center;
+}
+.insenha{
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    padding-left: 36px;
+    padding-right: 36px;
+    margin: 10px;
+    text-align: center;
+}
+.buttonlogin{
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    padding-left: 100px;
+    padding-right: 100px;
+    margin: 10px;
+    background-color: black;
+    color: white;
+}
+.buttonlogin:hover{
+    background-color: white;
+    color: black;
+}
+.aquii{
+    text-decoration: none;
+    color: white;
+}
+.aquii:hover{
+    color: #ddcb00;
+}
+
+.logolog{
+    margin-top: 1%;
+    margin-left: 1%;
+    width: 6%;
+}
+.imglogin{
+    width: 50%;
+    margin-top: 20%;
+    margin-left: 400px;
+}
+@keyframes saidaParaDireita {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(100%);
+    }
+}
+
+.animar-saida-direita {
+    animation: saidaParaDireita 0.5s forwards;
+}

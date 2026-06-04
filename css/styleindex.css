@@ -1,0 +1,35 @@
+body{
+    background-color: white;
+}
+
+.navbar{
+    background-color: rgba(255, 255, 255, 0.3);
+}
+
+.cad{
+    margin-left: 850px;
+    text-decoration: none;
+    color: white;
+    background-color: #DDCB00;
+    padding: 15px;
+    border-radius: 10px;
+    border-color: black;
+}
+.cad:hover{
+    background-color: black;
+    color: white;
+}
+
+.log{
+    margin-right: 100px;
+    text-decoration: none;
+    color: white;
+    background-color: #DDCB00;
+    padding: 15px;
+    border-radius: 10px;
+    border-color: black;
+}
+.log:hover{
+    background-color: black;
+    color: white;
+}

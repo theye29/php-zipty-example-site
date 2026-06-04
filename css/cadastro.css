@@ -1,0 +1,123 @@
+body {
+    background-color: #080404;
+    font-family: 'Roboto', sans-serif;
+}
+
+.formCadastro {
+    background-color: rgba(255, 255, 255, 1);
+    margin-top: 5%;
+    margin-left: 27%;
+    margin-right: 34%;
+    padding: 40px;
+    border-radius: 10px;
+    text-align: center;
+    position: relative;
+}
+
+.inusuariocad,
+.inemailcad,
+.incpfcad,
+.incnpjcad,
+.insenhacad {
+    border-radius: 5px;
+    padding: 10px;
+    padding-left: 36px;
+    padding-right: 36px;
+    margin: 10px;
+    text-align: center;
+}
+
+.incnhcad,
+.inplacacad {
+    border-radius: 5px;
+    text-align: center;
+}
+
+.buttoncad {
+    border: none;
+    border-radius: 5px;
+    padding: 10px;
+    padding-left: 50px;
+    padding-right: 50px;
+    margin: 10px;
+}
+
+.buttoncad:hover {
+    background-color: black;
+    color: white;
+}
+
+.aquii {
+    text-decoration: none;
+    color: black;
+}
+
+.aquii:hover {
+    color: #ddcb00;
+}
+
+.logolog {
+    width: 7%;
+}
+
+.imgcad {
+    width: 75%;
+    margin-top: 5%;
+}
+
+.choiceContainer {
+    opacity: 1;
+    transition: opacity 0.5s;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.botao-escolha {
+    cursor: pointer;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    font-size: 2rem;
+    padding: 20px;
+    margin: 10px;
+    background-color: #dcdcdc; 
+    border: 5px solid #ffffff; 
+    border-radius: 10px;
+    font-family: fantasy;
+    transition: background-color 0.3s, opacity 0.5s;
+}
+
+.botao-escolha:hover {
+    background-color: #c0c0c0;
+}
+
+.emoji {
+    font-size: 50px;
+}
+
+#formContainer {
+    opacity: 0;
+    display: none;
+    transition: opacity 0.5s;
+}
+
+@keyframes entradaPelaEsquerda {
+    0% {
+        transform: translateX(0);
+    }
+    100% {
+        transform: translateX(-100%);
+    }
+}
+
+.animar-entrada-esquerda {
+    animation: entradaPelaEsquerda 0.5s forwards;
+}
+
+#formFile{
+    width: 26px;
+    text-align: center;
+}
+
+

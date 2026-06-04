@@ -1,0 +1,91 @@
+body {
+    background-color: #080404;
+    font-family: 'Roboto', sans-serif;
+}
+
+input{
+    background-color: rgb(111, 120, 120) !important;
+}
+
+.cont{
+    justify-content: center !important;
+}
+
+.filf{
+    display: none;
+}
+
+.cardoso {
+    margin-top: 5% !important;
+    background: transparent;
+
+}
+
+.carf {
+    width: 600px !important;
+    height: 600px !important;
+    border: 5px solid !important;
+}
+
+.namez{
+    font-size: 30px !important;
+    text-decoration: none;
+    color: rgb(0, 0, 0);
+    background-color: rgb(222, 222, 222);
+    padding: 15px;
+    border-radius: 15px;
+}
+.namez:hover{
+    background-color: rgba(222, 222, 222, 0.3);
+    color: white;
+}
+
+.namezi{
+    font-size: 30px !important;
+    font-weight: bold !important;
+}
+
+.namezinho {
+    font-size: 30px !important;
+}
+
+.button-voltar {
+    background: #fff;
+    border: none;
+    padding: 10px 20px;
+    display: inline-block;
+    font-size: 15px;
+    font-weight: 600;
+    width: 120px;
+    text-transform: uppercase;
+    cursor: pointer;
+    transform: skew(-21deg);
+  }
+  
+  span {
+    display: inline-block;
+    transform: skew(21deg);
+  }
+  
+  .button-voltar::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    bottom: 0;
+    right: 100%;
+    left: 0;
+    background: rgb(20, 20, 20);
+    opacity: 0;
+    z-index: -1;
+    transition: all 0.5s;
+  }
+  
+  .button-voltar:hover {
+    color: #fff;
+  }
+  
+  .button-voltar:hover::before {
+    left: 0;
+    right: 0;
+    opacity: 1;
+  }
